@@ -2,13 +2,13 @@
 #include <string>
 
 template <typename T>
-class Schrödinger
+class Schrodinger
 {
 private:
     T cat;
 
 public:
-    Schrödinger(T value) : cat(value) {}
+    Schrodinger(T value) : cat(value) {}
 
     void setContent(T value)
     {
@@ -42,7 +42,7 @@ int main()
     {
     case 1:
     {
-        Schrödinger<int> intBox(num);
+        Schrodinger<int> intBox(num);
         intBox.printValue();
 
         break;
@@ -50,21 +50,21 @@ int main()
 
     case 2:
     {
-        Schrödinger<float> floatBox(deci);
+        Schrodinger<float> floatBox(deci);
         floatBox.printValue();
         break;
     }
 
     case 3:
     {
-        Schrödinger<double> doubleBox(big);
+        Schrodinger<double> doubleBox(big);
         doubleBox.printValue();
         break;
     }
 
     case 4:
     {
-        Schrödinger<std::string> stringBox(string);
+        Schrodinger<std::string> stringBox(string);
         stringBox.printValue();
 
         break;
